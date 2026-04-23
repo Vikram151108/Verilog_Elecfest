@@ -1,4 +1,4 @@
-// This is your "Top Module"
+
 module and_gate (
     input a, 
     input b, 
